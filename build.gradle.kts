@@ -16,7 +16,6 @@ loom {
 
 	mods {
 		register("morehud") {
-			sourceSet(sourceSets.main.get())
 			sourceSet(sourceSets.getByName("client"))
 		}
 	}

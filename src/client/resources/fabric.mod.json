@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "morehud",
+  "version": "${version}",
+  "name": "MoreHUD",
+  "description": "Adds additional elements to your HUD",
+  "authors": [
+    "LachCrafter"
+  ],
+  "license": "CC0-1.0",
+  "icon": "assets/template-mod/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.lachcrafter.morehud.MoreHUD"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "morehud.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
