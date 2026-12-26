@@ -1,9 +1,11 @@
 package de.lachcrafter.morehud;
 
+import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.TextColor;
 import net.minecraft.world.item.ItemStack;
 
 public class Util {
+    public static final Minecraft MC = Minecraft.getInstance();
 
     public static int getItemDurability(ItemStack itemStack) {
         assert itemStack.getMaxDamage() != 0;
